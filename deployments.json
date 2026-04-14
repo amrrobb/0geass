@@ -1,0 +1,10 @@
+{
+  "network": "0G Galileo Testnet",
+  "chainId": 16602,
+  "deployer": "0x77C037fbF42e85dB1487B390b08f58C00f438812",
+  "explorer": "https://chainscan-galileo.0g.ai",
+  "contracts": {
+    "GeassToken": "0xEfA79f90A2a9400A32De384b742d22524c4A69d5",
+    "GeassGovernor": "0x05E8e5b32a22ACE9696d432125Bf96a4C64f699b"
+  }
+}

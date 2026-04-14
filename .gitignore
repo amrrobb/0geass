@@ -1,6 +1,10 @@
 .env
+.env.local
 out/
 cache/
 broadcast/
 node_modules/
 .next/
+dist/
+*.log
+.DS_Store
